@@ -1,0 +1,4 @@
+# Real member data: never commit
+*.xlsx
+*.csv
+output/
